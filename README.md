@@ -32,7 +32,7 @@ _currently available for thesis supervision. Feel free to [contact me](mailto:lu
 
 | Journal | 2024 | 2025 | 2026 | **TOTAL** |
 |:---|---:|---:|---:|---:|
-| [Applied Energy](https://www.sciencedirect.com/journal/applied-energy) | 0 | 2 | 0 | **2** |
+| [Applied Energy](https://www.sciencedirect.com/journal/applied-energy) | 0 | 2 | 1 | **3** |
 | [Energy & AI](https://www.sciencedirect.com/journal/energy-and-ai) | 2 | 0 | 0 | **2** |
 | [International Journal of Forecasting](https://www.sciencedirect.com/journal/international-journal-of-forecasting) | 0 | 1 | 1 | **2** |
 | [IEEE Transactions on Power Systems](https://xplorestaging.ieee.org/xpl/RecentIssue.jsp?punumber=59) | 0 | 1 | 0 | **1** |
@@ -42,7 +42,7 @@ _currently available for thesis supervision. Feel free to [contact me](mailto:lu
 | [Energy Reports](https://www.sciencedirect.com/journal/energy-reports) | 0 | 0 | 1 | **1** |
 | [Applied Sciences](https://www.mdpi.com/journal/applsci) | 1 | 0 | 0 | **1** |
 | [Journal of Risk and Financial Management](https://www.mdpi.com/journal/jrfm) | 1 | 0 | 0 | **1** |
-| **TOTAL** | **4** | **7** | **2** | **13** |  
+| **TOTAL** | **4** | **7** | **3** | **14** |  
 
 
 <br/>
